@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.fleet/
+
+# Kotlin
+.kotlin/
+
+# Local config
+local.properties
+
+# macOS / Xcode
+.DS_Store
+xcuserdata/
